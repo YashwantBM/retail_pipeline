@@ -1,3 +1,5 @@
+{{ config(materialized = 'table') }}
+
 SELECT
     product_category,
     SUM(total_amount) AS total_revenue,
